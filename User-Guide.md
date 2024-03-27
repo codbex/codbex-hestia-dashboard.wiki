@@ -24,7 +24,7 @@ Open the `Employees` dropdown
 - Add the `Employees` you want to work with
 
 
-Example flow:
+### Example flow:
 
 1. **Logging In**:
    - The user logs into the inventory management system using their credentials.
