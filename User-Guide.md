@@ -40,12 +40,10 @@ Open the `Employees` dropdown
 4. **Generating Sales Invoice**:
    - After creating a sales order, the user generates a sales invoice based on the order details.
    - The system automatically calculates the total amount due and generates an invoice.
-   - The invoice is then sent to the customer via email or other communication channels.
 
 5. **Payment Orders**:
    - Upon receiving payment from the customer, the user records the payment against the respective sales invoice.
    - They enter payment details such as amount, date, and mode of payment (cash, credit card, etc.).
-   - The system updates the invoice status as paid.
 
 6. **Goods Issues**:
    - As orders are confirmed and payments received, the user prepares goods for shipment.
@@ -65,6 +63,3 @@ Open the `Employees` dropdown
 9. **Reporting and Analysis**:
    - Users can access various reports and analytics provided by the system to track sales performance, inventory turnover, profitability, etc.
    - These insights help in making informed decisions regarding purchasing, pricing, and overall business strategy.
-
-10. **System Maintenance**:
-    - Regular system maintenance tasks such as data backup, software updates, and user access management are performed as needed to ensure smooth operation of the inventory management system.
