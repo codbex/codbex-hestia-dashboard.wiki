@@ -32,7 +32,7 @@ Open the `Products` dropdown
 - Add the `Products` you will sell in your stores
 - Add your products and their stock levels to the `Catalogue` for each store
 
-### Example flow:
+### Example flow
 
 1. **Logging In**:
    - The user logs into the inventory management system using their credentials.
