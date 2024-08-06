@@ -1,4 +1,3 @@
-
 ### Configurations
 
 Open the `Configuration` dropdown
@@ -31,7 +30,7 @@ Open the `Products` dropdown
 - Add the `Products` you will sell in your stores
 - Add your products and their stock levels to the `Catalogue` for each store
 
-### Example flow
+### Example flow:
 
 1. **Logging In**:
    - The user logs into the inventory management system using their credentials.
@@ -49,7 +48,7 @@ Open the `Products` dropdown
    - The system automatically calculates the total amount due and generates an invoice.
 
 5. **Payment Orders**:
-   - Upon receiving payment from the customer, the user records the payment against the respective sales invoice.
+   - Upon receiving payment from the customer, the user records the payment against the respective sales invoice or sales order.
    - They enter payment details such as amount, date, and mode of payment (cash, credit card, etc.).
 
 6. **Goods Issues**:
@@ -70,3 +69,4 @@ Open the `Products` dropdown
 9. **Reporting and Analysis**:
    - Users can access various reports and analytics provided by the system to track sales performance, inventory turnover, profitability, etc.
    - These insights help in making informed decisions regarding purchasing, pricing, and overall business strategy.
+
